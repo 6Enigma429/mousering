@@ -1,0 +1,5 @@
+# mousering: lets the logged-in user (uaccess) read mice and create the virtual devices it needs.
+# Only pointer devices – keyboards stay unreadable for normal programs.
+SUBSYSTEM=="input", KERNEL=="event*", ENV{ID_INPUT_MOUSE}=="1", ENV{ID_INPUT_KEYBOARD}!="1", TAG+="uaccess"
+# virtual devices: the pass-through copy of each mouse, plus keyboard/pointer for the ring actions
+KERNEL=="uinput", SUBSYSTEM=="misc", TAG+="uaccess", OPTIONS+="static_node=uinput"

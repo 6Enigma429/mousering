@@ -1,0 +1,7 @@
+{
+  "uuid": "mousering@mousering.local",
+  "name": "Mouse Ring",
+  "description": "Shows the mousering action ring at the mouse pointer (hold the ring button of any mouse).",
+  "shell-version": ["47", "48", "49", "50"],
+  "version": 1
+}

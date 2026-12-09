@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Mouse Ring
+Comment=Arrange and style the action ring for your mouse
+Exec=@DIR@/mousering-editor
+Icon=input-mouse
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=mouse;ring;radial;menu;pie;shortcut;
